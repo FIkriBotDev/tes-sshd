@@ -301,11 +301,29 @@
       },
       {
         "tanggal": "2026-11-28",
-        "ringkasan": "Belum ada penjualan hari ini",
-        "penyebab": "Belum ada aktivitas",
-        "saran": "Cek stok dan siapkan jualan hari ini",
-        "timestamp": 1795878977751,
-        "generated_by": "template"
+        "ringkasan": "Hari ini untung Rp 10.000, sama-sama dibanding kemarin yang Rp 0 karena selisihnya Rp 10.000.",
+        "penyebab": "Uang masuk Rp 30.000 dan modal keluar Rp 20.000, jadi masih kebantu. Nasi Goreng dan Matcha Latte masing-masing laku 1, tapi Nasi Goreng mulai menipis.",
+        "saran": "Cek stok dan siapkan bahan untuk Nasi Goreng supaya tidak sampai habis besok.",
+        "timestamp": 1795879001936,
+        "generated_by": "ai",
+        "data_context": {
+          "untung_hari_ini": 10000,
+          "untung_kemarin": 0,
+          "selisih": 10000,
+          "persen_selisih": 0,
+          "uang_masuk": 30000,
+          "modal": 20000,
+          "pengeluaran": 0,
+          "produk_terlaris": [
+            "Nasi Goreng (1 terjual)",
+            "Matcha Latte (1 terjual)"
+          ],
+          "produk_habis": [],
+          "produk_menipis": [
+            "Nasi Goreng"
+          ],
+          "kasbon_belum_lunas": 0
+        }
       }
     ],
     "refresh_count": {
@@ -324,7 +342,7 @@
       "20261119": 1,
       "20261120": 2,
       "20261124": 1,
-      "20261128": 1
+      "20261128": 2
     }
   },
   {
