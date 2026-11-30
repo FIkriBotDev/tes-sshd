@@ -4239,6 +4239,31 @@
         "bayar": 10000,
         "kembalian": 0,
         "day": 20787
+      },
+      {
+        "id": "84bb4d02-8f2c-40f0-b881-ad6656fe7890",
+        "timestamp": 1796009007603,
+        "items": [
+          {
+            "id": 1796008737284,
+            "n": "nasi goreng",
+            "p": 10000,
+            "c": 8000,
+            "q": 1
+          }
+        ],
+        "total": 10000,
+        "subtotal": 10000,
+        "diskon": 0,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn": 0,
+        "ppn_persen": 0,
+        "kasir": "Kelompok2",
+        "void": false,
+        "bayar": 10000,
+        "kembalian": 0,
+        "day": 20787
       }
     ]
   }
