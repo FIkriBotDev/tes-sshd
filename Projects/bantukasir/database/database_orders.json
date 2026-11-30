@@ -492,6 +492,37 @@
   },
   {
     "user_id": "user_1796005475302",
-    "orders": []
+    "orders": [
+      {
+        "order_id": "order_1796010044779",
+        "order_number": 399,
+        "customer_name": "Rofi",
+        "items": [
+          {
+            "id": 1796008737284,
+            "name": "nasi goreng",
+            "price": 10000,
+            "cost": 8000,
+            "quantity": 1,
+            "image": "https://images.unsplash.com/photo-1680674774705-90b4904b3a7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE0ODUwfDB8MXxzZWFyY2h8MXx8bmFzaSUyMGdvcmVuZ3xlbnwwfHx8fDE3OTYwMDc1ODN8MA&ixlib=rb-4.1.0&q=80&w=400",
+            "variant_index": null
+          },
+          {
+            "id": 1796008768075,
+            "name": "es teh",
+            "price": 5000,
+            "cost": 3000,
+            "quantity": 1,
+            "image": "https://images.unsplash.com/photo-1741241858511-13978ec7a067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE0ODUwfDB8MXxzZWFyY2h8MXx8ZXMlMjB0ZWh8ZW58MHx8fHwxNzk2MDA3NjM1fDA&ixlib=rb-4.1.0&q=80&w=400",
+            "variant_index": null
+          }
+        ],
+        "subtotal": 15000,
+        "status": "pending",
+        "created_at": 1796010044779,
+        "payment_method": null,
+        "processed_by": null
+      }
+    ]
   }
 ]
