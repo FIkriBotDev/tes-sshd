@@ -26,5 +26,12 @@
     "order_enabled": true,
     "order_url": "https://bantukasir.biz.id/order?toko=itgyx93l-hk9qzeh-lw7f",
     "qr_code_base64": null
+  },
+  {
+    "user_id": "user_1796005475302",
+    "toko_id": "xnszg39p-fgib9m7-9f8d",
+    "order_enabled": false,
+    "order_url": "https://bantukasir.biz.id/order?toko=xnszg39p-fgib9m7-9f8d",
+    "qr_code_base64": null
   }
 ]
