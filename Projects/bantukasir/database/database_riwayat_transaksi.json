@@ -4206,29 +4206,6 @@
         "kasir": "Kelompok2",
         "void": true,
         "day": 20787
-      },
-      {
-        "id": "9aa203b2-3cf5-4630-bc0e-c8550d08b3c5",
-        "timestamp": 1796008008981,
-        "items": [
-          {
-            "id": 1796007659497,
-            "n": "es teh",
-            "p": 5000,
-            "c": 3000,
-            "q": 1
-          }
-        ],
-        "total": 5000,
-        "subtotal": 5000,
-        "diskon": 0,
-        "diskon_persen": 0,
-        "diskon_nominal": 0,
-        "ppn": 0,
-        "ppn_persen": 0,
-        "kasir": "Kelompok2",
-        "void": true,
-        "day": 20787
       }
     ]
   }
