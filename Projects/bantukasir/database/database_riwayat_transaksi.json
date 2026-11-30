@@ -4179,34 +4179,5 @@
         "day": 20775
       }
     ]
-  },
-  {
-    "user_id": "user_1796005475302",
-    "transaksi": [
-      {
-        "id": "TRX-07927568",
-        "timestamp": 1796007927568,
-        "items": [
-          {
-            "id": 1796007619390,
-            "n": "nasi goreng",
-            "p": 10000,
-            "c": 8000,
-            "q": 1
-          }
-        ],
-        "total": 10000,
-        "subtotal": 10000,
-        "diskon": 0,
-        "diskon_persen": 0,
-        "diskon_nominal": 0,
-        "ppn": 0,
-        "ppn_persen": 0,
-        "metode_bayar": "qris",
-        "kasir": "Kelompok2",
-        "void": true,
-        "day": 20787
-      }
-    ]
   }
 ]
