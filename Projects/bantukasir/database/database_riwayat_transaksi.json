@@ -4264,6 +4264,52 @@
         "bayar": 10000,
         "kembalian": 0,
         "day": 20787
+      },
+      {
+        "id": "trx_1796010102514",
+        "items": [
+          {
+            "id": 1796008737284,
+            "n": "nasi goreng",
+            "p": 10000,
+            "c": 8000,
+            "q": 1,
+            "vi": null
+          },
+          {
+            "id": 1796008768075,
+            "n": "es teh",
+            "p": 5000,
+            "c": 3000,
+            "q": 1,
+            "vi": null
+          }
+        ],
+        "total": 15000,
+        "method": "tunai",
+        "timestamp": 1796010102514,
+        "day": 20787,
+        "void": false,
+        "from_order": "order_1796010044779",
+        "customer_name": "Rofi"
+      },
+      {
+        "id": "TRX-10103028",
+        "timestamp": 1796010103028,
+        "items": [],
+        "total": 15000,
+        "subtotal": 15000,
+        "diskon": 0,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn": 0,
+        "ppn_persen": 0,
+        "metode_bayar": "tunai",
+        "kasir": "Kelompok2",
+        "void": false,
+        "bayar": 15000,
+        "kembalian": 0,
+        "day": 20787
       }
     ]
   }
