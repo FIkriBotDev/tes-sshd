@@ -143,6 +143,21 @@
     "email": "contoh@gmaill.com",
     "password": "$2b$10$sXofV1EMpLe.uLqjpikrme7Nv2qJnbhVDRf66jE8VqExjKPqbzOam",
     "created_at": "2026-11-30T03:52:37.381Z",
-    "last_login": "2026-11-30T03:52:37.381Z"
+    "last_login": "2026-11-30T03:52:37.381Z",
+    "kasir": "contoh",
+    "qris": "",
+    "tema": "terang",
+    "pajak": false,
+    "kats": [
+      "Minuman",
+      "Makanan",
+      "Camilan"
+    ],
+    "ppn_aktif": false,
+    "ppn_persen": 11,
+    "diskon_global_aktif": false,
+    "diskon_global_tipe": "persen",
+    "diskon_global_persen": 0,
+    "diskon_global_nominal": 0
   }
 ]
