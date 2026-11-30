@@ -4182,6 +4182,38 @@
   },
   {
     "user_id": "user_1796005475302",
-    "transaksi": []
+    "transaksi": [
+      {
+        "id": "TRX-08810675",
+        "timestamp": 1796008810675,
+        "items": [
+          {
+            "id": 1796008737284,
+            "n": "nasi goreng",
+            "p": 10000,
+            "c": 8000,
+            "q": 1
+          },
+          {
+            "id": 1796008768075,
+            "n": "es teh",
+            "p": 5000,
+            "c": 3000,
+            "q": 1
+          }
+        ],
+        "total": 15000,
+        "subtotal": 15000,
+        "diskon": 0,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn": 0,
+        "ppn_persen": 0,
+        "metode_bayar": "qris",
+        "kasir": "Kelompok2",
+        "void": false,
+        "day": 20787
+      }
+    ]
   }
 ]
