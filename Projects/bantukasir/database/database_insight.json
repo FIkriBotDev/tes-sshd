@@ -631,5 +631,21 @@
       "20261116": 1,
       "20261118": 2
     }
+  },
+  {
+    "user_id": "user_1796005475302",
+    "insights": [
+      {
+        "tanggal": "2026-11-30",
+        "ringkasan": "Belum ada penjualan hari ini",
+        "penyebab": "Belum ada aktivitas",
+        "saran": "Cek stok dan siapkan jualan hari ini",
+        "timestamp": 1796005477670,
+        "generated_by": "template"
+      }
+    ],
+    "refresh_count": {
+      "20261130": 1
+    }
   }
 ]
