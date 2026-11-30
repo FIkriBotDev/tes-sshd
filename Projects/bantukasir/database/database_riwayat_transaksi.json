@@ -4315,6 +4315,33 @@
   },
   {
     "user_id": "user_1796010757381",
-    "transaksi": []
+    "transaksi": [
+      {
+        "id": "TRX-10886836",
+        "timestamp": 1796010886836,
+        "items": [
+          {
+            "id": 1796010822482,
+            "n": "green tea",
+            "p": 20000,
+            "c": 18000,
+            "q": 1
+          }
+        ],
+        "total": 20000,
+        "subtotal": 20000,
+        "diskon": 0,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn": 0,
+        "ppn_persen": 0,
+        "metode_bayar": "tunai",
+        "kasir": "contoh",
+        "void": false,
+        "bayar": 50000,
+        "kembalian": 30000,
+        "day": 20787
+      }
+    ]
   }
 ]
