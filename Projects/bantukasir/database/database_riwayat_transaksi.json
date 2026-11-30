@@ -4213,6 +4213,32 @@
         "kasir": "Kelompok2",
         "void": false,
         "day": 20787
+      },
+      {
+        "id": "TRX-08859062",
+        "timestamp": 1796008859062,
+        "items": [
+          {
+            "id": 1796008737284,
+            "n": "nasi goreng",
+            "p": 10000,
+            "c": 8000,
+            "q": 1
+          }
+        ],
+        "total": 10000,
+        "subtotal": 10000,
+        "diskon": 0,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn": 0,
+        "ppn_persen": 0,
+        "metode_bayar": "tunai",
+        "kasir": "Kelompok2",
+        "void": false,
+        "bayar": 10000,
+        "kembalian": 0,
+        "day": 20787
       }
     ]
   }
