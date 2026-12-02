@@ -62,3 +62,12 @@
 [2026-12-02 07:20:03] toto.co.id | konten tidak terindikasi ilegal (skor 0 < 8)
 [2026-12-02 07:20:04] toto.com | konten tidak terindikasi ilegal (skor 0 < 8)
 [2026-12-02 07:20:26] toto.jp | tidak dapat diakses (ConnectTimeout)
+[2026-12-02 07:35:58] slot--dewa200.com | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:35:58] slot-gaming---idrhoki138.com | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:35:59] invintory.com | konten tidak terindikasi ilegal (skor 0 < 8)
+[2026-12-02 07:36:14] ovxyftbkmb.net | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:36:14] cdnlogic.net | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:36:15] fffiiillleee.com | terproteksi WAF/Cloudflare, tidak bisa dianalisis otomatis
+[2026-12-02 07:36:15] mersinbu.com | HTTP 444
+[2026-12-02 07:36:15] chaport.com | konten tidak terindikasi ilegal (skor 0 < 8)
+[2026-12-02 07:36:15] upcloudobjects.com | terproteksi WAF/Cloudflare, tidak bisa dianalisis otomatis

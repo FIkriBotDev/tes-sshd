@@ -1,0 +1,57 @@
+{
+  "host": "slothtechnology.com",
+  "url": "https://rajalangitcun.com/",
+  "status": 200,
+  "fetched_at_utc": "2026-12-02T07:36:14.592133Z",
+  "sha256": "1771083e8748062b145dcebd289ec8e18360ca2cbc5f86fff1fff3af0198c881",
+  "ips": [
+    "104.21.28.238",
+    "172.67.147.228",
+    "2606:4700:3037::6815:1cee",
+    "2606:4700:3030::ac43:93e4"
+  ],
+  "ip_country": "",
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 07:36:14 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "cloudflare",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "X-Powered-By": "PHP/8.3.37",
+    "Set-Cookie": "PHPSESSID=ahth89bammlgar20u8tl9j257u; path=/; secure; HttpOnly; SameSite=None",
+    "Cache-Control": "no-cache, private",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bXMe4Iy5N08a3DnIVknIpYQ0VmApGO1HNwhMXNN8Re8HNyuEWPAXfBQYEmQKbnCl4nekc4itfdVt95ztRLza%2F5%2Fdm5PCjUdrJzz1iY%2Bd16%2BEJ8ApTABktv63cKjQsFYqDU6GIA%3D%3D\"}]}",
+    "vary": "accept-encoding",
+    "cf-cache-status": "DYNAMIC",
+    "Content-Encoding": "zstd",
+    "CF-RAY": "a638a8d129f0c950-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "redirect_chain": [
+    "https://slothtechnology.com/",
+    "https://rajalangitcun.com/"
+  ],
+  "category": "judi_online",
+  "score": 29,
+  "matched": [
+    "slot gacor",
+    "slot online",
+    "togel",
+    "maxwin",
+    "rtp slot",
+    "judi online",
+    "link alternatif"
+  ],
+  "id_signals": [
+    "lang=id",
+    "teks berbahasa Indonesia (0.24)",
+    "nomor HP Indonesia"
+  ],
+  "ids": {
+    "ga": [],
+    "wa": [],
+    "tg": []
+  },
+  "favicon_hash": ""
+}

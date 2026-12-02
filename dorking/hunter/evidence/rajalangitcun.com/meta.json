@@ -1,0 +1,55 @@
+{
+  "host": "rajalangitcun.com",
+  "url": "https://rajalangitcun.com/",
+  "status": 200,
+  "fetched_at_utc": "2026-12-02T07:36:15.328261Z",
+  "sha256": "1771083e8748062b145dcebd289ec8e18360ca2cbc5f86fff1fff3af0198c881",
+  "ips": [
+    "172.67.164.29",
+    "104.21.66.197",
+    "2606:4700:3036::ac43:a41d",
+    "2606:4700:3037::6815:42c5"
+  ],
+  "ip_country": "",
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 07:36:15 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Server": "cloudflare",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "X-Powered-By": "PHP/8.3.37",
+    "Cache-Control": "no-cache, private",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FPkwTxu26DbBUP9gzqNrHtnL1Ntkd8DUSncBtowtEmTm5uQWNGERDUX1guLjvReFioLe%2FhYdZzpFsgLnuwMYvtMjgK595KaqgPe%2B1KtxRV2VqCeoXwSqlqG5Px4N%2FvVhZjSUwg%3D%3D\"}]}",
+    "vary": "accept-encoding",
+    "cf-cache-status": "DYNAMIC",
+    "Content-Encoding": "zstd",
+    "CF-RAY": "a638a8d59ecdc950-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "redirect_chain": [
+    "https://rajalangitcun.com/"
+  ],
+  "category": "judi_online",
+  "score": 29,
+  "matched": [
+    "slot gacor",
+    "slot online",
+    "togel",
+    "maxwin",
+    "rtp slot",
+    "judi online",
+    "link alternatif"
+  ],
+  "id_signals": [
+    "lang=id",
+    "teks berbahasa Indonesia (0.24)",
+    "nomor HP Indonesia"
+  ],
+  "ids": {
+    "ga": [],
+    "wa": [],
+    "tg": []
+  },
+  "favicon_hash": ""
+}
