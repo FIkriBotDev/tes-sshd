@@ -1,0 +1,1 @@
+docker run -d -p 5080:8080 0rickyy0/certstream-server-go
