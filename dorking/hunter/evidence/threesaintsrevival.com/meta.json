@@ -1,0 +1,56 @@
+{
+  "host": "threesaintsrevival.com",
+  "url": "https://erp.immo-pop.com/",
+  "status": 200,
+  "fetched_at_utc": "2026-12-02T07:15:25.255272Z",
+  "sha256": "874a262c0f0528c9e387ab5de997ab2fb31ef8043361f5b313717f3692a39035",
+  "ips": [
+    "104.21.55.190",
+    "172.67.172.105",
+    "2606:4700:3031::6815:37be",
+    "2606:4700:3033::ac43:ac69"
+  ],
+  "ip_country": "",
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 07:15:24 GMT",
+    "Server": "Apache",
+    "Upgrade": "h2",
+    "Connection": "Upgrade, close",
+    "Last-Modified": "Tue, 23 Jun 2026 10:01:22 GMT",
+    "ETag": "\"4ad49-654e8d75422eb-gzip\"",
+    "Accept-Ranges": "bytes",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Transfer-Encoding": "chunked",
+    "Content-Type": "text/html"
+  },
+  "redirect_chain": [
+    "https://threesaintsrevival.com/",
+    "https://erp.immo-pop.com/"
+  ],
+  "category": "judi_online",
+  "score": 22,
+  "matched": [
+    "togel",
+    "toto macau",
+    "bandar togel"
+  ],
+  "id_signals": [
+    "lang=id",
+    "teks berbahasa Indonesia (0.19)",
+    "bank/e-wallet/Rp",
+    "nomor HP Indonesia"
+  ],
+  "ids": {
+    "ga": [
+      "G-0LSM1YJSPZ"
+    ],
+    "wa": [
+      "628116833411",
+      "6281380009898",
+      "6285388992009"
+    ],
+    "tg": []
+  },
+  "favicon_hash": ""
+}

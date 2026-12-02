@@ -1,0 +1,65 @@
+{
+  "host": "alexistogel.com",
+  "url": "https://alexistogel.com/",
+  "status": 200,
+  "fetched_at_utc": "2026-12-02T07:15:20.918490Z",
+  "sha256": "dd4ecbed51de9f0f3d2945b913f994a35367e42f4053ad84fb1191ee8089fbe8",
+  "ips": [
+    "207.89.22.11",
+    "207.89.22.10"
+  ],
+  "ip_country": "SG",
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 07:15:20 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Set-Cookie": "__cflb=0H28vUa86sJtBNLk3cJzfe9UikdBQKrQxCSvEKgwrAx; HttpOnly; SameSite=None; Secure; Path=/; Expires=Thu, 03 Dec 2026 06:15:20 GMT, __cf_bm=5Oi0VaMoljdyFRVsigTLJ_gKV84fkkv16SbfoY1RAyQ-1796195719.979485-1.0.1.1-ZmHtn3sHGTiQCALmPNcxn3wDGdsDx.3nEA3QHegykQ8zqVo9nnuF9RKuNNXeJ1v3pqTFTuhHlct8WB90zcIDnRyiIvxdEUe7E2_E4EbHQ52YLTMpR7FoyEF8fWppSBRb; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=alexistogel.com; Expires=Wed, 02 Dec 2026 07:45:20 GMT, _cfuvid=_EpFj9b69_ma5cbMuNN7gFujKCOLMPJO8dW99rZjZ5I-1796195719.979485-1.0.1.1-8rJGUOMsizkGsYAh49WrrUeeScfZrEDf1ioEvmBDIGw; HttpOnly; SameSite=None; Secure; Path=/; Domain=alexistogel.com",
+    "CF-Ray": "a6388a31db88b268-IAD",
+    "CF-Cache-Status": "DYNAMIC",
+    "Age": "1600",
+    "Cache-Control": "public, s-maxage=900",
+    "Server": "cloudflare",
+    "X-Frame-Options": "DENY",
+    "Vary": "Accept-Encoding",
+    "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://*.google-analytics.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; frame-src 'self' https://*.doubleclick.net https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Cache": "HIT",
+    "X-Cache-Hits": "3",
+    "X-Cacheable": "1",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Encoding": "gzip"
+  },
+  "redirect_chain": [
+    "https://alexistogel.com/"
+  ],
+  "category": "judi_online",
+  "score": 47,
+  "matched": [
+    "slot gacor",
+    "slot online",
+    "situs slot",
+    "togel",
+    "rtp slot",
+    "casino online",
+    "live casino",
+    "bandar togel"
+  ],
+  "id_signals": [
+    "teks berbahasa Indonesia (0.25)",
+    "bank/e-wallet/Rp"
+  ],
+  "ids": {
+    "ga": [
+      "G-E89SVV8TF9",
+      "G-R40SSJES9D"
+    ],
+    "wa": [],
+    "tg": [
+      "alexistogel16",
+      "alexistogel5"
+    ]
+  },
+  "favicon_hash": ""
+}

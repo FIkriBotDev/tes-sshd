@@ -1,0 +1,65 @@
+{
+  "host": "creadominica.org",
+  "url": "https://creadominica.org/",
+  "status": 200,
+  "fetched_at_utc": "2026-12-02T07:15:23.776885Z",
+  "sha256": "94ba8e16906c35f68172f59550b3e6e8c69b2f3f325146753c61e2604813a251",
+  "ips": [
+    "207.89.22.10",
+    "207.89.22.11"
+  ],
+  "ip_country": "SG",
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 07:15:23 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "Set-Cookie": "__cflb=0H28vUa86sJtBNLk3cJzfe9UikdBQKrTAf1WvGZkqeC; HttpOnly; SameSite=None; Secure; Path=/; Expires=Thu, 03 Dec 2026 06:15:23 GMT, __cf_bm=SaQ2XoFZ2g5BvtR4TMCWpwRvo5FAoXHOHTbpgV_VjQg-1796195722.368721-1.0.1.1-B82MfPFW8L5Vh3CN7CciyNsNBFGlMNM5kZ81a9xYmxzhcaU1yeORRXWKJk4O6AK0CBoWLYp45VxsR_AQ7DKOLS3jvo64jrBXsI.6kqI5yDIAUMyuLH_jxgZLtEoEwItu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=creadominica.org; Expires=Wed, 02 Dec 2026 07:45:23 GMT, _cfuvid=8eN2WHjEgF025r0CXYc4SFp_mWydfrKnOBiqlokRkHA-1796195722.368721-1.0.1.1-9.Z6tBLD5ppeOoWUB8vcb4dFh0yKpOvRy..z0J_rkqI; HttpOnly; SameSite=None; Secure; Path=/; Domain=creadominica.org",
+    "CF-Ray": "a6388a40c8f1d225-IAD",
+    "CF-Cache-Status": "DYNAMIC",
+    "Age": "0",
+    "Cache-Control": "public, s-maxage=900",
+    "Server": "cloudflare",
+    "X-Frame-Options": "DENY",
+    "Vary": "Accept-Encoding",
+    "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://*.google-analytics.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; frame-src 'self' https://*.doubleclick.net https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=()",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Cache": "MISS",
+    "X-Cache-Hits": "0",
+    "X-Cacheable": "1",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Encoding": "gzip"
+  },
+  "redirect_chain": [
+    "https://creadominica.org/"
+  ],
+  "category": "judi_online",
+  "score": 47,
+  "matched": [
+    "slot gacor",
+    "slot online",
+    "situs slot",
+    "togel",
+    "rtp slot",
+    "casino online",
+    "live casino",
+    "bandar togel"
+  ],
+  "id_signals": [
+    "teks berbahasa Indonesia (0.25)",
+    "bank/e-wallet/Rp"
+  ],
+  "ids": {
+    "ga": [
+      "G-E89SVV8TF9",
+      "G-R40SSJES9D"
+    ],
+    "wa": [],
+    "tg": [
+      "alexistogel16",
+      "alexistogel5"
+    ]
+  },
+  "favicon_hash": ""
+}
