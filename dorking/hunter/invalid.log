@@ -55,3 +55,10 @@
 [2026-12-02 07:15:25] giphy.com | HTTP 403
 [2026-12-02 07:15:26] imgkita.digital | konten tidak terindikasi ilegal (skor 0 < 8)
 [2026-12-02 07:17:45] reviews-washer-dryer.com | tidak dapat diakses (ConnectTimeout)
+[2026-12-02 07:20:02] co.jp | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:20:02] toto-group.jp | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:20:02] totokenpo.jp | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:20:02] gov.tr | DNS tidak ter-resolve / IP non-publik
+[2026-12-02 07:20:03] toto.co.id | konten tidak terindikasi ilegal (skor 0 < 8)
+[2026-12-02 07:20:04] toto.com | konten tidak terindikasi ilegal (skor 0 < 8)
+[2026-12-02 07:20:26] toto.jp | tidak dapat diakses (ConnectTimeout)
