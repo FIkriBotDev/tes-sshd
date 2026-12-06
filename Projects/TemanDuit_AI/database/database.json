@@ -723,11 +723,11 @@
       "title": "Bangun",
       "frequency": "daily",
       "dueDate": "2026-08-07T21:19:00.000Z",
-      "nextTrigger": "2026-12-06T21:19:00.000Z",
+      "nextTrigger": "2026-12-07T21:19:00.000Z",
       "isActive": true,
       "createdAt": "2026-08-06T14:19:59.967Z",
-      "updatedAt": "2026-12-05T22:16:01.161Z",
-      "lastTriggered": "2026-12-05T22:16:01.161Z"
+      "updatedAt": "2026-12-06T21:19:01.180Z",
+      "lastTriggered": "2026-12-06T21:19:01.180Z"
     },
     {
       "id": "f02ab251-b058-42f7-9d08-ef76f6144a19",
@@ -4781,6 +4781,17 @@
       "sentToTelegram": true,
       "relatedId": "f02ab251-b058-42f7-9d08-ef76f6144a19",
       "createdAt": "2026-12-06T19:11:00.741Z"
+    },
+    {
+      "id": "8f20dfdd-b263-401c-ad9b-5e4748cee862",
+      "userId": "3eae76d2-71e8-4c23-ba4d-ec37d674d032",
+      "type": "reminder_due",
+      "title": "⏰ Bangun",
+      "message": "Reminder: Bangun",
+      "isRead": false,
+      "sentToTelegram": true,
+      "relatedId": "43f6210a-748c-460d-867f-dae41525a2f1",
+      "createdAt": "2026-12-06T21:19:00.646Z"
     }
   ],
   "aiInsights": []
