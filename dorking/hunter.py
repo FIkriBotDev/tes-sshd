@@ -175,10 +175,6 @@ def run_google_dorking(dorks: list[str], google_api_key: str = "", google_cx: st
         collected.update(res)
     return collected
 
-
-# ==============================================================================
-# 3. METODE 2: CERTIFICATE TRANSPARENCY LOGS (crt.sh)
-# ==============================================================================
 def run_ct_logs(patterns: list[str]) -> set[str]:
     """
     Mencari domain & subdomain dari Certificate Transparency Logs (crt.sh).
