@@ -5718,3 +5718,4 @@
 [Tue Dec 8 09:40 GMT+8] 2001:250:4000:821f:8860:1f77:1845:d9ee Request to /api/v1/models/public [GET]
 [Tue Dec 8 09:40 GMT+8] 2001:250:4000:821f:8860:1f77:1845:d9ee Request to /api/models/public [GET]
 [Tue Dec 8 09:40 GMT+8] 2001:250:4000:821f:8860:1f77:1845:d9ee Request to /api/model/models [GET]
+[Tue Dec 8 09:40 GMT+8] 2001:250:4000:821f:8860:1f77:1845:d9ee Request to /api/status [GET]
