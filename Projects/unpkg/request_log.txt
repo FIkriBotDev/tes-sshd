@@ -5679,3 +5679,4 @@
 [Tue Dec 8 09:03 GMT+8] 2001:250:4000:41a7:c066:663:b4ca:7252 Request to /api/v1/models/public [GET]
 [Tue Dec 8 09:03 GMT+8] 2001:250:4000:41a7:c066:663:b4ca:7252 Request to /api/models/public [GET]
 [Tue Dec 8 09:03 GMT+8] 2001:250:4000:41a7:c066:663:b4ca:7252 Request to /api/model/models [GET]
+[Tue Dec 8 09:39 GMT+8] 2001:250:4000:821f:8860:1f77:1845:d9ee Request to /api/pricing [GET]
