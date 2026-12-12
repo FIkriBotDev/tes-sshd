@@ -5732,3 +5732,4 @@
 [Thu Dec 10 06:50 GMT+8] 2001:250:4000:821f:1915:cad7:2202:f3ce Request to /api/notice [GET]
 [Thu Dec 10 06:50 GMT+8] 2001:250:4000:821f:1915:cad7:2202:f3ce Request to /api/v1/pricing [GET]
 [Thu Dec 10 06:50 GMT+8] 2001:250:4000:821f:1915:cad7:2202:f3ce Request to /api/ratio_config [GET]
+[Sat Dec 12 04:56 GMT+8] 182.8.178.84 Request to /api/text/gpt-5-4-nano [POST]
