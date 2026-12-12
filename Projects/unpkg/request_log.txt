@@ -5743,3 +5743,7 @@
 [Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/v1/pricing [GET]
 [Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/v1/settings/public [GET]
 [Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/settings/public [GET]
+[Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/catalog [GET]
+[Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /v1/settings [GET]
+[Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/v1/catalog [GET]
+[Sat Dec 12 10:23 GMT+8] 2001:250:4000:821f:9908:fb98:a8bf:c7ae Request to /api/v1/public/models [GET]
